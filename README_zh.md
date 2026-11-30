@@ -8,7 +8,7 @@ Wakey 是一款轻量级的 macOS 状态栏助手。
 [![macOS](https://img.shields.io/badge/macOS-14.0+-blue.svg)](https://developer.apple.com/macos/)
 [![License](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 
-![Hero](./docs/wakey.intro.webp)
+![Wakey —— macOS、iPhone 与 iPad 的状态栏助手](./docs/readme-preview-zh.png)
 
 ## ✨ 功能特性
 

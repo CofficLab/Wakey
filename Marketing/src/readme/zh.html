@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<title>Wakey — README hero (zh)</title>
+<link rel="stylesheet" href="../shared/poster.css">
+<link rel="stylesheet" href="../shared/readme.css">
+</head>
+<body class="readme zh t-intro">
+
+<div class="copy">
+  <div class="brand-row"><img src="../assets/wakey-icon.png" alt=""><span class="brand-name">Wakey</span><span class="badge">状态栏助手</span></div>
+  <div class="rule"></div>
+  <h1>让 Mac 保持清醒，<br>也让你记得休息</h1>
+  <p class="sub">防休眠与护眼、活动、补水提醒都住在状态栏：演示、下载、编译不被打断，三个提醒到点就叫你休息。</p>
+  <div class="platform-chips">
+    <span class="pchip"><i></i>macOS</span>
+    <span class="pchip"><i></i>iPhone</span>
+    <span class="pchip"><i></i>iPad</span>
+  </div>
+</div>
+
+<div class="tagline">工作不中断，休息不忘记。</div>
+
+<div class="mac-window" id="screen-mac"></div>
+
+<div class="phone-slot">
+  <div class="phone-frame"><div class="phone-screen" id="screen-phone"></div></div>
+</div>
+
+<script src="../shared/poster.js"></script>
+<script>
+renderWakey({ lang: 'hans', platform: 'mac', view: 'intro', target: 'screen-mac' });
+renderWakey({ lang: 'hans', platform: 'iphone', view: 'eyecare', target: 'screen-phone', assetBase: '../assets' });
+</script>
+</body>
+</html>
