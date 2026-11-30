@@ -1,0 +1,21 @@
+Wakey - Bộ đếm thời gian Pomodoro tập trung cho công việc sâu
+
+Pomodoro tối giản và bộ đếm thời gian tập trung dành cho người sáng tạo, nhà phát triển và nhân viên tri thức. Được thiết kế cho các phiên làm việc không bị phân tâm trên macOS.
+
+Wakey giúp bạn sắp xếp ngày của mình thành những lần chạy nước rút tập trung và những khoảng nghỉ có chủ ý. Không có nguồn cấp dữ liệu, không có tính năng xã hội—chỉ là một bộ đếm thời gian bình tĩnh, đáng tin cậy luôn sẵn sàng phục vụ bạn.
+
+Các tính năng chính
+• Các buổi tập trung theo phong cách Pomodoro với thời gian nghỉ ngắn và dài
+• Thông báo tinh tế, không xâm phạm vào cuối phiên
+• Giao diện đơn giản, gọn gàng, mang lại cảm giác nguyên bản trên macOS
+• Thiết kế gọn nhẹ với mức sử dụng tài nguyên tối thiểu
+
+Tại sao chọn Wakey?
+
+Nhiều ứng dụng năng suất cố gắng thực hiện mọi thứ—quản lý tác vụ, lịch, theo dõi thói quen—và cuối cùng khiến bạn choáng ngợp. Wakey chỉ tập trung vào một điều: giúp bạn tập trung làm việc sâu với đồng hồ hẹn giờ rõ ràng, dễ nhìn và quy trình đơn giản.
+
+Hoàn hảo cho
+• Nhà phát triển và nhà thiết kế cần thời gian tập trung lâu dài và không bị gián đoạn
+• Học sinh chuẩn bị thi hoặc làm dự án
+• Nhà văn, nhà nghiên cứu và nhà sáng tạo
+• Bất kỳ ai thích một công cụ năng suất yên tĩnh, không bị chơi game

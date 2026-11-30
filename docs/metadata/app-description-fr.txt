@@ -1,0 +1,21 @@
+Wakey - Minuterie Pomodoro ciblée pour un travail en profondeur
+
+Un Pomodoro minimaliste et une minuterie de concentration pour les créateurs, les développeurs et les travailleurs du savoir. Conçu pour des sessions sans distraction sur macOS.
+
+Wakey vous aide à structurer votre journée en sprints ciblés et en pauses intentionnelles. Pas de flux, pas de fonctionnalités sociales, juste une minuterie calme et fiable qui ne vous gêne pas.
+
+Principales fonctionnalités
+• Séances de concentration de style Pomodoro avec des pauses courtes et longues
+• Notifications subtiles et non intrusives à la fin de la session
+• Interface simple et claire qui semble native sur macOS
+• Conception légère avec une utilisation minimale des ressources
+
+Pourquoi choisir Wakey ?
+
+De nombreuses applications de productivité essaient de tout faire (gestion des tâches, calendriers, suivi des habitudes) et finissent par vous submerger. Wakey se concentre sur une seule chose : vous aider à rester dans un travail en profondeur avec une minuterie claire et visible et un flux simple.
+
+Parfait pour
+• Développeurs et concepteurs qui ont besoin d'un temps de concentration long et ininterrompu
+• Étudiants préparant des examens ou travaillant sur des projets
+• Écrivains, chercheurs et créateurs
+• Tous ceux qui préfèrent un outil de productivité silencieux et non gamifié

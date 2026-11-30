@@ -1,0 +1,21 @@
+Wakey - Pengatur Waktu Pomodoro yang Terfokus untuk Pekerjaan Mendalam
+
+Pomodoro minimalis dan pengatur waktu fokus untuk pembuat konten, pengembang, dan pekerja pengetahuan. Dirancang untuk sesi bebas gangguan di macOS.
+
+Wakey membantu Anda menyusun hari Anda menjadi sprint yang terfokus dan istirahat yang disengaja. Tanpa feed, tanpa fitur sosial—hanya pengatur waktu yang tenang dan andal yang tidak mengganggu Anda.
+
+Fitur Utama
+• Sesi fokus gaya Pomodoro dengan istirahat pendek dan panjang
+• Pemberitahuan yang halus dan tidak mengganggu di akhir sesi
+• Antarmuka sederhana dan bersih yang terasa asli di macOS
+• Desain ringan dengan penggunaan sumber daya minimal
+
+Mengapa Memilih Wakey?
+
+Banyak aplikasi produktivitas yang mencoba melakukan segalanya—manajemen tugas, kalender, pelacakan kebiasaan—dan akhirnya membuat Anda kewalahan. Wakey berfokus pada satu hal saja: membantu Anda terus melakukan pekerjaan mendalam dengan pengatur waktu yang jelas dan terlihat serta alur yang sederhana.
+
+Sempurna Untuk
+• Pengembang dan desainer yang membutuhkan waktu fokus yang lama dan tidak terputus
+• Siswa mempersiapkan ujian atau mengerjakan proyek
+• Penulis, peneliti, dan pencipta
+• Siapa pun yang lebih menyukai alat produktivitas non-gamifikasi yang senyap

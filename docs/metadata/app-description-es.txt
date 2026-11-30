@@ -1,0 +1,21 @@
+Wakey - Temporizador Pomodoro enfocado para trabajo profundo
+
+Un Pomodoro minimalista y un temporizador de concentración para creadores, desarrolladores y trabajadores del conocimiento. Diseñado para sesiones sin distracciones en macOS.
+
+Wakey te ayuda a estructurar tu día en sprints enfocados y descansos intencionales. Sin feeds ni funciones sociales: solo un temporizador tranquilo y confiable que se aparta de tu camino.
+
+Características clave
+• Sesiones de concentración estilo Pomodoro con descansos cortos y largos.
+• Notificaciones sutiles y no intrusivas al finalizar la sesión
+• Interfaz simple y limpia que parece nativa en macOS
+• Diseño liviano con uso mínimo de recursos
+
+¿Por qué elegir Wakey?
+
+Muchas aplicaciones de productividad intentan hacer de todo (gestión de tareas, calendarios, seguimiento de hábitos) y terminan abrumándote. Wakey se centra únicamente en una cosa: ayudarle a permanecer en el trabajo profundo con un cronómetro claro y visible y un flujo simple.
+
+Perfecto para
+• Desarrolladores y diseñadores que necesitan un tiempo de concentración prolongado e ininterrumpido
+• Estudiantes que se preparan para exámenes o trabajan en proyectos.
+• Escritores, investigadores y creadores
+• Cualquiera que prefiera una herramienta de productividad silenciosa y no gamificada

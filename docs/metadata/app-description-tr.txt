@@ -1,0 +1,21 @@
+Wakey - Derin Çalışma için Odaklanmış Pomodoro Zamanlayıcısı
+
+Yaratıcılar, geliştiriciler ve bilgi çalışanları için minimalist bir Pomodoro ve odaklanma zamanlayıcısı. MacOS'ta dikkat dağıtıcı olmayan oturumlar için tasarlandı.
+
+Wakey, gününüzü odaklanmış sprintler ve kasıtlı molalar halinde yapılandırmanıza yardımcı olur. Yayın yok, sosyal özellik yok; yalnızca yolunuza çıkan sakin, güvenilir bir zamanlayıcı.
+
+Temel Özellikler
+• Kısa ve uzun aralar içeren Pomodoro tarzı odaklanma oturumları
+• Oturumun sonunda ince, müdahaleci olmayan bildirimler
+• macOS'ta yerel hissi veren basit, temiz arayüz
+• Minimum kaynak kullanımıyla hafif tasarım
+
+Neden Wakey'i Seçmelisiniz?
+
+Çoğu üretkenlik uygulaması her şeyi (görev yönetimi, takvimler, alışkanlık takibi) yapmaya çalışır ve sonunda bunalıma girer. Wakey yalnızca tek bir şeye odaklanır: net, görünür bir zamanlayıcı ve basit bir akışla derin çalışmanıza devam etmenize yardımcı olmak.
+
+İçin mükemmel
+• Uzun, kesintisiz odaklanma süresine ihtiyaç duyan geliştiriciler ve tasarımcılar
+• Sınavlara hazırlanan veya projeler üzerinde çalışan öğrenciler
+• Yazarlar, araştırmacılar ve yaratıcılar
+• Sessiz, oyunlaştırılmamış bir üretkenlik aracını tercih eden herkes
