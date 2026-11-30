@@ -1,0 +1,21 @@
+Wakey - Temporizador Pomodoro focado para trabalho profundo
+
+Um Pomodoro minimalista e cronômetro de foco para criadores, desenvolvedores e profissionais do conhecimento. Projetado para sessões sem distrações no macOS.
+
+Wakey ajuda você a estruturar seu dia em sprints focados e pausas intencionais. Sem feeds, sem recursos sociais – apenas um cronômetro calmo e confiável que sai do seu caminho.
+
+Principais recursos
+• Sessões de foco no estilo Pomodoro com intervalos curtos e longos
+• Notificações sutis e não intrusivas no final da sessão
+• Interface simples e limpa que parece nativa no macOS
+• Design leve com uso mínimo de recursos
+
+Por que escolher Wakey?
+
+Muitos aplicativos de produtividade tentam fazer tudo – gerenciamento de tarefas, calendários, monitoramento de hábitos – e acabam sobrecarregando você. Wakey se concentra em apenas uma coisa: ajudar você a permanecer no trabalho profundo com um cronômetro claro e visível e um fluxo simples.
+
+Perfeito para
+• Desenvolvedores e designers que precisam de tempo de foco longo e ininterrupto
+• Alunos se preparando para exames ou trabalhando em projetos
+• Escritores, pesquisadores e criadores
+• Qualquer pessoa que prefira uma ferramenta de produtividade silenciosa e sem jogos

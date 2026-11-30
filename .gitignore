@@ -72,3 +72,8 @@ fastlane/screenshots/**/*.png
 fastlane/test_output
 
 Build*.profraw
+
+# App Store poster render output
+Marketing/AppStoreScreenshots/iphone-*/
+Marketing/AppStoreScreenshots/ipad-*/
+Marketing/AppStoreScreenshots/mac-*/

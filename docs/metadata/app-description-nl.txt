@@ -1,0 +1,21 @@
+Wakey - Gerichte Pomodoro-timer voor diep werk
+
+Een minimalistische Pomodoro en focustimer voor makers, ontwikkelaars en kenniswerkers. Ontworpen voor afleidingsvrije sessies op macOS.
+
+Wakey helpt je je dag te structureren in gerichte sprints en opzettelijke pauzes. Geen feeds, geen sociale functies, alleen een rustige, betrouwbare timer die je uit de weg gaat.
+
+Belangrijkste kenmerken
+• Focussessies in Pomodoro-stijl met korte en lange pauzes
+• Subtiele, niet-opdringerige meldingen aan het einde van de sessie
+• Eenvoudige, overzichtelijke interface die native aanvoelt op macOS
+• Lichtgewicht ontwerp met minimaal gebruik van hulpbronnen
+
+Waarom kiezen voor Wakey?
+
+Veel productiviteitsapps proberen alles te doen (taakbeheer, agenda's, het bijhouden van gewoonten) en uiteindelijk overweldigen ze je. Wakey richt zich maar op één ding: u helpen diep aan het werk te blijven met een duidelijke, zichtbare timer en een eenvoudige flow.
+
+Perfect voor
+• Ontwikkelaars en ontwerpers die lange, ononderbroken focustijd nodig hebben
+• Studenten bereiden zich voor op examens of werken aan projecten
+• Schrijvers, onderzoekers en makers
+• Iedereen die de voorkeur geeft aan een stille, niet-gamified productiviteitstool

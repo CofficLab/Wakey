@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Wakey — README hero (en)</title>
+<link rel="stylesheet" href="../shared/poster.css">
+<link rel="stylesheet" href="../shared/readme.css">
+</head>
+<body class="readme en t-intro">
+
+<div class="copy">
+  <div class="brand-row"><img src="../assets/wakey-icon.png" alt=""><span class="brand-name">Wakey</span><span class="badge">Menu Bar Companion</span></div>
+  <div class="rule"></div>
+  <h1>Stay awake,<br>rest on time</h1>
+  <p class="sub">Anti-sleep and three break reminders live in your menu bar: presentations and builds run uninterrupted, while eye care, stretch and hydration pull you away on schedule.</p>
+  <div class="platform-chips">
+    <span class="pchip"><i></i>macOS</span>
+    <span class="pchip"><i></i>iPhone</span>
+    <span class="pchip"><i></i>iPad</span>
+  </div>
+</div>
+
+<div class="tagline">Work uninterrupted, never miss a break.</div>
+
+<div class="mac-window" id="screen-mac"></div>
+
+<div class="phone-slot">
+  <div class="phone-frame"><div class="phone-screen" id="screen-phone"></div></div>
+</div>
+
+<script src="../shared/poster.js"></script>
+<script>
+renderWakey({ lang: 'en', platform: 'mac', view: 'intro', target: 'screen-mac' });
+renderWakey({ lang: 'en', platform: 'iphone', view: 'eyecare', target: 'screen-phone', assetBase: '../assets' });
+</script>
+</body>
+</html>

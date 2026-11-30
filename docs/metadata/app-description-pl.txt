@@ -1,0 +1,21 @@
+Wakey – Skoncentrowany zegar Pomodoro do głębokiej pracy
+
+Minimalistyczny Pomodoro i licznik czasu skupienia dla twórców, programistów i pracowników umysłowych. Zaprojektowany z myślą o sesjach pozbawionych zakłóceń w systemie macOS.
+
+Wakey pomaga zorganizować dzień w formie skoncentrowanych sprintów i celowych przerw. Żadnych kanałów ani funkcji społecznościowych — po prostu spokojny, niezawodny zegar, który nie przeszkadza.
+
+Kluczowe funkcje
+• Sesje skupienia w stylu Pomodoro z krótkimi i długimi przerwami
+• Subtelne, nieinwazyjne powiadomienia na koniec sesji
+• Prosty, przejrzysty interfejs, który działa natywnie w systemie macOS
+• Lekka konstrukcja przy minimalnym zużyciu zasobów
+
+Dlaczego warto wybrać Wakey?
+
+Wiele aplikacji zwiększających produktywność próbuje zrobić wszystko – zarządzać zadaniami, kalendarzami, śledzić nawyki – ale kończy się to przytłaczaniem. Wakey skupia się tylko na jednej rzeczy: pomaga Ci utrzymać głęboką pracę dzięki przejrzystemu, widocznemu licznikowi czasu i prostemu przepływowi.
+
+Idealny dla
+• Programiści i projektanci, którzy potrzebują długiego, nieprzerwanego czasu skupienia
+• Studenci przygotowujący się do egzaminów lub pracujący nad projektami
+• Pisarze, badacze i twórcy
+• Każdy, kto woli ciche, niezintegrowane z grami narzędzie zwiększające produktywność

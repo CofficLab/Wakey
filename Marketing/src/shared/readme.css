@@ -1,0 +1,113 @@
+/* Wakey README hero — 1400 × 700 CSS px, rendered at 2× (2800 × 1400).
+   复用 poster.css 的暗色主题、品牌行、Mac 窗口与 iPhone 外壳。 */
+
+body.readme {
+  width: 1400px;
+  height: 700px;
+}
+
+/* ===================== 左侧文案 ===================== */
+
+.copy {
+  position: absolute;
+  left: 72px;
+  top: 116px;
+  width: 430px;
+  z-index: 4;
+}
+
+.copy .rule { margin-top: 26px; }
+
+.copy h1 {
+  margin-top: 18px;
+  font-size: 46px;
+  line-height: 1.22;
+}
+
+.copy .sub {
+  margin-top: 18px;
+  max-width: 404px;
+  font-size: 16px;
+  line-height: 1.68;
+}
+
+.platform-chips {
+  display: flex;
+  gap: 9px;
+  margin-top: 26px;
+}
+
+.pchip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 13px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  color: #cfd3de;
+}
+
+.pchip i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--tint);
+}
+
+/* ===================== 底部标语 ===================== */
+
+.tagline {
+  position: absolute;
+  left: 72px;
+  bottom: 66px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 13.5px;
+  letter-spacing: 0.01em;
+  color: var(--ink-mute);
+  z-index: 4;
+}
+
+.tagline::before {
+  content: "";
+  width: 3px;
+  height: 17px;
+  border-radius: 2px;
+  background: var(--tint);
+}
+
+/* ===================== Mac 窗口（菜单栏 + 弹窗） ===================== */
+
+body.readme .mac-window {
+  left: 520px;
+  top: 128px;
+  width: 580px;
+  height: 480px;
+  box-shadow:
+    0 46px 110px rgba(0, 0, 0, 0.6),
+    0 0 110px rgba(62, 198, 240, 0.14);
+}
+
+/* ===================== iPhone ===================== */
+
+.phone-slot {
+  position: absolute;
+  left: 1116px;
+  top: 96px;
+  z-index: 3;
+  transform: scale(0.5);
+  transform-origin: top left;
+}
+
+body.readme .phone-frame {
+  box-shadow:
+    0 40px 90px rgba(0, 0, 0, 0.66),
+    0 0 90px rgba(62, 198, 240, 0.18);
+}
+
+body.readme.en .m-count { font-size: 24px; gap: 8px; }
