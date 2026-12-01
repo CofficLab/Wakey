@@ -96,8 +96,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiPluginCaffeinate.git",
       "state" : {
-        "revision" : "3cee2c81e0e795f17420ba3addf81dec5591cd77",
-        "version" : "1.2.4"
+        "revision" : "daf7907a3e564d2de0b3fcca3273e73c9f128d21",
+        "version" : "1.2.5"
       }
     },
     {
