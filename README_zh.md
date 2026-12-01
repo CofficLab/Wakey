@@ -67,6 +67,5 @@ UI 测试位于 `WakeyUITests/`，在 Xcode 中针对已构建的 App 运行。
 - [**GitOK**](https://github.com/CofficLab/GitOK) — 全方位 Git 项目管理工具
 - [**Ticktone**](https://github.com/CofficLab/Ticktone) — macOS 与 iOS 精准节拍器
 - [**Cisum**](https://github.com/CofficLab/Cisum) — Apple 平台音乐播放器
-- [**Kuzee**](https://github.com/CofficLab/Kuzee) — 轻量笔记应用
 - [**BookletMaker**](https://github.com/CofficLab/BookletMaker) — 跨平台 PDF 小册子制作工具
 - [**Playmoment**](https://github.com/CofficLab/Playmoment) — 跨平台迷你游戏合集

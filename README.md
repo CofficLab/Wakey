@@ -67,6 +67,5 @@ This project is licensed under the GNU General Public License v3.0. See [LICENSE
 - [**GitOK**](https://github.com/CofficLab/GitOK) — Comprehensive Git project management tool
 - [**Ticktone**](https://github.com/CofficLab/Ticktone) — Precise metronome for macOS and iOS
 - [**Cisum**](https://github.com/CofficLab/Cisum) — Music player for Apple platforms
-- [**Kuzee**](https://github.com/CofficLab/Kuzee) — Lightweight note-taking application
 - [**BookletMaker**](https://github.com/CofficLab/BookletMaker) — Cross-platform PDF booklet creation utility
 - [**Playmoment**](https://github.com/CofficLab/Playmoment) — Cross-platform mini-game collection
