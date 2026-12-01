@@ -123,8 +123,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiPluginEyeCareReminder.git",
       "state" : {
-        "revision" : "72bd82ddf3b192b130d3cb8fd7d76cd2ef4623d9",
-        "version" : "1.4.4"
+        "revision" : "d2b51720ff30d0320ee85c37d5b3707281d7c6be",
+        "version" : "1.4.5"
       }
     },
     {
@@ -141,8 +141,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiPluginHydrationReminder.git",
       "state" : {
-        "revision" : "31fa06d9d45f660350b84d01dcab93703ac93914",
-        "version" : "1.4.3"
+        "revision" : "5243df6c2912cad47747641e9cdc4b19f40dc3eb",
+        "version" : "1.4.4"
       }
     },
     {
@@ -195,8 +195,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiPluginStretchReminder.git",
       "state" : {
-        "revision" : "f4d33d238c9badeea7ec61413bc23676cb53de54",
-        "version" : "1.4.3"
+        "revision" : "cbbf5277e9a352b599ae7f7d3ac558d7b1711b50",
+        "version" : "1.4.4"
       }
     },
     {
