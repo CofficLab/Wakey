@@ -123,8 +123,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiPluginEyeCareReminder.git",
       "state" : {
-        "revision" : "59119721a58686b4895de573cec508b3a1b56a48",
-        "version" : "1.4.1"
+        "revision" : "c4e49730754e305c666dc08a6b0b90142d9d7f61",
+        "version" : "1.4.2"
       }
     },
     {
