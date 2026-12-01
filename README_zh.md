@@ -59,3 +59,14 @@ UI 测试位于 `WakeyUITests/`，在 Xcode 中针对已构建的 App 运行。
 ## 📄 许可证
 
 本项目采用 GNU 通用公共许可证 v3.0（GPL-3.0） - 查看 [LICENSE](LICENSE) 文件了解详情。
+
+## 🌐 我们的其他项目
+
+- [**Lumi**](https://github.com/CofficLab/Lumi) — AI 驱动的 macOS 桌面助理
+- [**Lode**](https://github.com/CofficLab/Lode) — macOS 原生数据库管理器，支持 SQLite、MySQL、PostgreSQL 和 Redis
+- [**GitOK**](https://github.com/CofficLab/GitOK) — 全方位 Git 项目管理工具
+- [**Ticktone**](https://github.com/CofficLab/Ticktone) — macOS 与 iOS 精准节拍器
+- [**Cisum**](https://github.com/CofficLab/Cisum) — Apple 平台音乐播放器
+- [**Kuzee**](https://github.com/CofficLab/Kuzee) — 轻量笔记应用
+- [**BookletMaker**](https://github.com/CofficLab/BookletMaker) — 跨平台 PDF 小册子制作工具
+- [**Playmoment**](https://github.com/CofficLab/Playmoment) — 跨平台迷你游戏合集

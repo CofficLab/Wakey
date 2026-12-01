@@ -59,3 +59,14 @@ UI tests live in `WakeyUITests/` and run from Xcode against a built app.
 ## 📄 License
 
 This project is licensed under the GNU General Public License v3.0. See [LICENSE](LICENSE) for details.
+
+## 🌐 Our Other Projects
+
+- [**Lumi**](https://github.com/CofficLab/Lumi) — AI-powered personal desktop assistant for macOS
+- [**Lode**](https://github.com/CofficLab/Lode) — Native macOS database manager for SQLite, MySQL, PostgreSQL, and Redis
+- [**GitOK**](https://github.com/CofficLab/GitOK) — Comprehensive Git project management tool
+- [**Ticktone**](https://github.com/CofficLab/Ticktone) — Precise metronome for macOS and iOS
+- [**Cisum**](https://github.com/CofficLab/Cisum) — Music player for Apple platforms
+- [**Kuzee**](https://github.com/CofficLab/Kuzee) — Lightweight note-taking application
+- [**BookletMaker**](https://github.com/CofficLab/BookletMaker) — Cross-platform PDF booklet creation utility
+- [**Playmoment**](https://github.com/CofficLab/Playmoment) — Cross-platform mini-game collection
