@@ -18,6 +18,9 @@ class WakeyUITestBase: XCTestCase {
 
     var launchLanguage: (language: String, locale: String)? { nil }
 
+    /// 额外启动参数（子类可覆写，例如清空持久化状态）。
+    var extraLaunchArguments: [String] { [] }
+
     /// 启动后由 app 打开设置窗口，为 UI 测试提供稳定的「有窗口」状态。
     var openSettingsOnLaunch: Bool { true }
 
@@ -48,6 +51,7 @@ class WakeyUITestBase: XCTestCase {
         if openSettingsOnLaunch {
             app.launchArguments.append("-wakey-open-settings")
         }
+        app.launchArguments += extraLaunchArguments
         if let launchLanguage {
             app.launchArguments += [
                 "-AppleLanguages", "(\(launchLanguage.language))",
@@ -67,8 +71,11 @@ class WakeyUITestBase: XCTestCase {
                 appHasNormalWindow,
                 "UI 测试前置条件失败：没有可见窗口。诊断：\(dumpAppWindowInfo())"
             )
+            // 窗口存在性已由上面的 CGWindowList 检查确认；这里不再做全树 AX
+            // 枚举（系统高负载时必然超时 "Timed out while evaluating UI query"），
+            // 只等任意窗口出现在 AX 树中，保证后续 AX 查询有目标。
             XCTAssertTrue(
-                element("wakey.settings.window").waitForExistence(timeout: 15),
+                app.windows.firstMatch.waitForExistence(timeout: 15),
                 "UI 测试前置条件失败：设置窗口未打开。诊断：\(dumpAppWindowInfo())"
             )
         }

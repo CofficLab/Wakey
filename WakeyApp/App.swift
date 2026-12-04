@@ -1,4 +1,6 @@
 import LumiFactory
+import OSLog
+import ProviderStorage
 import SwiftUI
 
 /// 应用入口：单个 target、单个 bundle id，平台差异由 `#if` 隔离。
@@ -21,8 +23,47 @@ struct WakeyApp: App {
         // 禁用窗口状态恢复必须在根 App.init 写入（恢复发生在 delegate 回调之前）。
         HostAppDelegate.prepareForLaunch()
         appDelegate.bootstrapper = WakeyAssembly.bootstrapper
+        Self.resetReminderStateIfRequested()
         #endif
     }
+
+
+    #if os(macOS)
+    /// 测试钩子：清空 / 预置提醒插件的持久化状态。
+    /// - `-wakey-reset-reminder-state`：三个提醒都从「未运行」开始。
+    /// - `-wakey-seed-user-reminder-state`：预置用户截图里的状态（护眼未运行，活动+补水运行中）。
+    private static func resetReminderStateIfRequested() {
+        let arguments = ProcessInfo.processInfo.arguments
+        let reset = arguments.contains("-wakey-reset-reminder-state")
+        let seed = arguments.contains("-wakey-seed-user-reminder-state")
+        guard reset || seed else { return }
+        MainActor.assumeIsolated {
+            let root = DefaultStorageProvider.makeDefaultDataRootDirectory()
+            let pluginIDs = ["EyeCareReminderPlugin", "StretchReminderPlugin", "HydrationReminderPlugin"]
+            for pluginID in pluginIDs {
+                let url = root.appendingPathComponent(pluginID, isDirectory: true)
+                    .appendingPathComponent("settings.plist")
+                try? FileManager.default.removeItem(at: url)
+            }
+            guard seed else { return }
+            let seeded: [String: [String: Any]] = [
+                "EyeCareReminderPlugin": ["EyeCareReminderActive": false],
+                "StretchReminderPlugin": ["StretchReminderActive": true],
+                "HydrationReminderPlugin": ["HydrationReminderActive": true],
+            ]
+            for (pluginID, values) in seeded {
+                let directory = root.appendingPathComponent(pluginID, isDirectory: true)
+                try? FileManager.default.createDirectory(at: directory, withIntermediateDirectories: true)
+                let url = directory.appendingPathComponent("settings.plist")
+                if let data = try? PropertyListSerialization.data(
+                    fromPropertyList: values, format: .binary, options: 0
+                ) {
+                    try? data.write(to: url)
+                }
+            }
+        }
+    }
+    #endif
 
     var body: some Scene {
         #if os(macOS)
