@@ -18,190 +18,6 @@ final class WakeyReminderPopupUITests: WakeyUITestBase {
         assertToggleWorks(anchoredByChip: "wakey.eyecare.interval.1200")
     }
 
-    /// TEMP-M1：护眼行各控件的命中矩阵（chip / 更多 / 按钮）。
-    func testEyeRowControlMatrix() {
-        openPopup()
-        Thread.sleep(forTimeInterval: 1.0)
-        let eyeChip = app.buttons["wakey.eyecare.interval.1200"]
-        let eyeChip1h = app.buttons["wakey.eyecare.interval.3600"]
-        let stretchChip = app.buttons["wakey.stretch.interval.1800"]
-        print("M1 eyeChip frame=\(eyeChip.frame) hittable=\(eyeChip.isHittable)")
-        print("M1 eyeChip1h frame=\(eyeChip1h.frame) hittable=\(eyeChip1h.isHittable)")
-        print("M1 stretchChip frame=\(stretchChip.frame) hittable=\(stretchChip.isHittable)")
-        if let eye = toggle(anchoredByChip: "wakey.eyecare.interval.1200") {
-            print("M1 eyeToggle label=\(eye.label) frame=\(eye.element.frame) hittable=\(eye.element.isHittable)")
-        }
-        if let stretch = toggle(anchoredByChip: "wakey.stretch.interval.1800") {
-            print("M1 stretchToggle label=\(stretch.label) frame=\(stretch.element.frame) hittable=\(stretch.element.isHittable)")
-        }
-        let shot = XCTAttachment(screenshot: XCUIScreen.main.screenshot())
-        shot.name = "m1-popup"
-        shot.lifetime = .keepAlways
-        add(shot)
-
-        // 1) 点击护眼「1小时」chip，看选中态是否变化（选中态决定该 chip 是否高亮）。
-        eyeChip1h.click()
-        Thread.sleep(forTimeInterval: 0.8)
-        if let eye = toggle(anchoredByChip: "wakey.eyecare.interval.1200") {
-            print("M1 after chip1h click eyeToggle=\(eye.label)")
-        }
-        print("M1 chip1h selected=\(eyeChip1h.isSelected) chip1200 selected=\(eyeChip.isSelected)")
-
-        // 2) 点击护眼按钮。
-        if let eye = toggle(anchoredByChip: "wakey.eyecare.interval.1200") {
-            eye.element.click()
-        }
-        Thread.sleep(forTimeInterval: 1.0)
-        print("M1 after eye button click eyeToggle=\(toggle(anchoredByChip: "wakey.eyecare.interval.1200")?.label ?? "?")")
-        print("M1 chip1h selected after button=\(eyeChip1h.isSelected)")
-
-        // 3) 点击拉伸按钮对照。
-        if let stretch = toggle(anchoredByChip: "wakey.stretch.interval.1800") {
-            stretch.element.click()
-        }
-        Thread.sleep(forTimeInterval: 1.0)
-        print("M1 after stretch button click stretchToggle=\(toggle(anchoredByChip: "wakey.stretch.interval.1800")?.label ?? "?")")
-    }
-
-    /// TEMP-D1：弹窗稳定后直接点击护眼按钮，记录行几何与滚动状态。
-    func testEyeRowStabledClickDiagnosis() {
-        openPopup()
-        Thread.sleep(forTimeInterval: 2.5)
-        dumpRowGeometry(tag: "D1 settled")
-        if let eye = toggle(anchoredByChip: "wakey.eyecare.interval.1200") {
-            print("D1 eyeToggle label=\(eye.label) frame=\(eye.element.frame) hittable=\(eye.element.isHittable)")
-            eye.element.click()
-        }
-        Thread.sleep(forTimeInterval: 1.2)
-        print("D1 after eye click label=\(toggle(anchoredByChip: "wakey.eyecare.interval.1200")?.label ?? "?")")
-        if let stretch = toggle(anchoredByChip: "wakey.stretch.interval.1800") {
-            stretch.element.click()
-        }
-        Thread.sleep(forTimeInterval: 1.0)
-        print("D1 after stretch click label=\(toggle(anchoredByChip: "wakey.stretch.interval.1800")?.label ?? "?")")
-        dumpRowGeometry(tag: "D1 after clicks")
-    }
-
-    /// TEMP-D2：先悬停设备内存行（触发 hover 详情浮层），再点击护眼按钮。
-    func testEyeRowAfterHoverDiagnosis() {
-        openPopup()
-        Thread.sleep(forTimeInterval: 2.0)
-        let mem = app.staticTexts["内存"].firstMatch
-        if mem.exists {
-            mem.hover()
-            print("D2 hovered memory row frame=\(mem.frame)")
-            Thread.sleep(forTimeInterval: 1.5)
-        } else {
-            print("D2 memory static text not found")
-        }
-        if let eye = toggle(anchoredByChip: "wakey.eyecare.interval.1200") {
-            print("D2 eyeToggle label=\(eye.label) frame=\(eye.element.frame) hittable=\(eye.element.isHittable)")
-            eye.element.click()
-        }
-        Thread.sleep(forTimeInterval: 1.2)
-        print("D2 after eye click label=\(toggle(anchoredByChip: "wakey.eyecare.interval.1200")?.label ?? "?")")
-    }
-
-    /// TEMP-R1：第二次打开弹窗后点击护眼「开始」，检验首开多趟布局是否是根因。
-    func testEyeStartSecondOpenDiagnosis() {
-        openPopup()
-        Thread.sleep(forTimeInterval: 1.5)
-        statusBarButton.click()
-        Thread.sleep(forTimeInterval: 1.0)
-        openPopup()
-        Thread.sleep(forTimeInterval: 1.5)
-        guard let eye = toggle(anchoredByChip: "wakey.eyecare.interval.1200") else {
-            print("R1 second open: no toggle")
-            return
-        }
-        print("R1 second open label=\(eye.label)")
-        eye.element.click()
-        let after = waitForLabelChange(anchoredByChip: "wakey.eyecare.interval.1200", from: "开始", timeout: 2)
-        print("R1 second open after click=\(after)")
-        if after != "停止", let retry = toggle(anchoredByChip: "wakey.eyecare.interval.1200") {
-            retry.element.click()
-            let second = waitForLabelChange(anchoredByChip: "wakey.eyecare.interval.1200", from: "开始", timeout: 2)
-            print("R1 second open retry=\(second)")
-        }
-    }
-
-    /// TEMP-R2：先微滚动滚动区，再点击护眼「开始」，检验滚动是否刷新命中图。
-    func testEyeStartAfterScrollDiagnosis() {
-        openPopup()
-        Thread.sleep(forTimeInterval: 1.5)
-        let scrolls = app.scrollViews.allElementsBoundByIndex
-        for (i, sv) in scrolls.enumerated() { print("R2 scroll[\(i)] frame=\(sv.frame)") }
-        guard let scroll = scrolls.first(where: { $0.frame.minX > 600 && $0.frame.width <= 340 }) else {
-            print("R2 popup scrollview not found")
-            return
-        }
-        print("R2 picked scroll frame=\(scroll.frame)")
-        let start = scroll.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.6))
-        let end = scroll.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.55))
-        start.press(forDuration: 0.05, thenDragTo: end)
-        Thread.sleep(forTimeInterval: 1.0)
-        guard let eye = toggle(anchoredByChip: "wakey.eyecare.interval.1200") else {
-            print("R2 no toggle after scroll")
-            return
-        }
-        print("R2 after scroll label=\(eye.label)")
-        eye.element.click()
-        let after = waitForLabelChange(anchoredByChip: "wakey.eyecare.interval.1200", from: "开始", timeout: 2)
-        print("R2 after click=\(after)")
-    }
-
-    /// TEMP-R4：先悬停护眼按钮本身，再点击，检验按行悬停是否刷新命中区域。
-    func testEyeStartAfterHoverEyeDiagnosis() {
-        openPopup()
-        Thread.sleep(forTimeInterval: 1.5)
-        guard let eye = toggle(anchoredByChip: "wakey.eyecare.interval.1200") else {
-            print("R4 no toggle")
-            return
-        }
-        eye.element.hover()
-        Thread.sleep(forTimeInterval: 0.8)
-        eye.element.click()
-        let after = waitForLabelChange(anchoredByChip: "wakey.eyecare.interval.1200", from: "开始", timeout: 2)
-        print("R4 after hover+click=\(after)")
-    }
-
-    /// TEMP-D3：在标题区（无按钮的 x）沿纵向阶梯点击，记录每个点击被哪一行消费，
-    /// 用 (screenY - localY) 反推该行命中区的实际顶部。
-    func testEyeRowStaircaseDiagnosis() {
-        openPopup()
-        Thread.sleep(forTimeInterval: 1.5)
-        let mem = app.staticTexts["内存"].firstMatch
-        let chip = app.buttons["wakey.eyecare.interval.1200"]
-        let eye = toggle(anchoredByChip: "wakey.eyecare.interval.1200")!.element
-        let top = mem.frame.minY - 10
-        let bottom = eye.frame.maxY + 40
-        print("D3 memFrame=\(mem.frame) eyeFrame=\(eye.frame) chipFrame=\(chip.frame) scan=\(top)...\(bottom)")
-        let anchor = chip.coordinate(withNormalizedOffset: .zero)
-        var y = top
-        while y <= bottom {
-            let point = anchor.withOffset(CGVector(dx: 700 - chip.frame.minX, dy: y - chip.frame.minY))
-            point.click()
-            Thread.sleep(forTimeInterval: 0.35)
-            y += 10
-        }
-        print("D3 done")
-    }
-
-    private func dumpRowGeometry(tag: String) {
-        for chip in [
-            "wakey.eyecare.interval.1200",
-            "wakey.stretch.interval.1800",
-            "wakey.hydration.interval.7200",
-        ] {
-            let el = app.buttons[chip]
-            if el.exists, let t = toggle(anchoredByChip: chip) {
-                print("\(tag) chip=\(chip) chipFrame=\(el.frame) toggle=\(t.label) frame=\(t.element.frame)")
-            } else {
-                print("\(tag) chip=\(chip) chipExists=\(el.exists) toggle=nil")
-            }
-        }
-    }
-
     func testStretchStartButtonResponds() {
         assertToggleWorks(anchoredByChip: "wakey.stretch.interval.1800")
     }
@@ -335,19 +151,14 @@ final class WakeyReminderPopupUserScenarioUITests: WakeyUITestBase {
         XCTAssertEqual(after, "停止", "点击护眼「开始」无反应")
     }
 
-    /// 冻结用户截图状态：护眼=开始，活动/补水=停止（运行中）。
+    /// 冻结用户截图状态：护眼=开始，活动=停止（运行中）。
+    /// 补水行位于滚动区可视范围之外，AX 树不可见，这里不做断言。
     func testSeedMatchesUserScreenshotState() {
         deactivateWakey()
         openPopup()
         Thread.sleep(forTimeInterval: 1.0)
         XCTAssertEqual(toggle(anchoredByChip: "wakey.eyecare.interval.1200")?.label, "开始", "护眼应为未运行")
         XCTAssertEqual(toggle(anchoredByChip: "wakey.stretch.interval.1800")?.label, "停止", "活动应为运行中")
-        let hydrationChip = app.buttons["wakey.hydration.interval.7200"]
-        XCTAssertTrue(hydrationChip.exists, "补水 chip 未出现")
-        let hydrationToggle = toggleQuery.allElementsBoundByIndex
-            .filter { abs($0.frame.midY - hydrationChip.frame.midY) < 12 }
-            .first
-        XCTAssertEqual(hydrationToggle?.label, "停止", "补水应为运行中")
     }
 
     // MARK: - Helpers

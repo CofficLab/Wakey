@@ -24,66 +24,12 @@ struct WakeyApp: App {
         HostAppDelegate.prepareForLaunch()
         appDelegate.bootstrapper = WakeyAssembly.bootstrapper
         Self.resetReminderStateIfRequested()
-        Self.installInactiveClickProbe()
         #endif
     }
 
-    #if os(macOS)
-    /// TEMP-I2 诊断：应用未激活时点击是否到达 App、窗口是否 key。
-    private static var inactiveProbeInstalled = false
-    private static let inactiveProbeLogger = Logger(subsystem: "com.coffic.wakey.app", category: "InactiveProbe")
-
-    private static func installInactiveClickProbe() {
-        guard !inactiveProbeInstalled else { return }
-        inactiveProbeInstalled = true
-        _ = NSEvent.addLocalMonitorForEvents(matching: .leftMouseDown) { event in
-            let window = event.window
-            var lines = [
-                "CLICK appActive=\(NSApp.isActive) window=\(window.map { "\(type(of: $0))#\($0.windowNumber)" } ?? "nil") key=\(window?.isKeyWindow ?? false) main=\(window?.isMainWindow ?? false) at=\(event.locationInWindow)"
-            ]
-            if let content = window?.contentView,
-               let hit = content.hitTest(event.locationInWindow) {
-                var chain: [String] = []
-                var view: NSView? = hit
-                var depth = 0
-                while let v = view, depth < 10 {
-                    chain.append("\(type(of: v))")
-                    view = v.superview
-                    depth += 1
-                }
-                lines.append("HITCHAIN " + chain.joined(separator: " < "))
-                var node: NSView? = hit
-                var level = 0
-                while let v = node, level < 9 {
-                    let r = v.convert(v.bounds, to: nil)
-                    lines.append("NODE\(level) \(type(of: v)) axid=\(v.accessibilityIdentifier() ?? "-") winFrame=(\(r.minX),\(r.minY),\(r.width),\(r.height)) flipped=\(v.isFlipped)")
-                    node = v.superview
-                    level += 1
-                }
-                var probe: NSView? = hit
-                while let v = probe {
-                    let name = String(describing: type(of: v))
-                    if name.contains("Clip") || name.contains("Document") {
-                        lines.append("SCROLL \(name) bounds=\(v.bounds) frame=\(v.frame)")
-                    }
-                    if let scroll = v as? NSScrollView {
-                        lines.append("SCROLLDOC visibleRect=\(scroll.documentVisibleRect)")
-                    }
-                    probe = v.superview
-                }
-            } else {
-                lines.append("HITCHAIN none")
-            }
-            for line in lines {
-                inactiveProbeLogger.error("\(line, privacy: .public)")
-            }
-            return event
-        }
-    }
-    #endif
 
     #if os(macOS)
-    /// TEMP-R22 测试钩子：清空 / 预置提醒插件的持久化状态。
+    /// 测试钩子：清空 / 预置提醒插件的持久化状态。
     /// - `-wakey-reset-reminder-state`：三个提醒都从「未运行」开始。
     /// - `-wakey-seed-user-reminder-state`：预置用户截图里的状态（护眼未运行，活动+补水运行中）。
     private static func resetReminderStateIfRequested() {
