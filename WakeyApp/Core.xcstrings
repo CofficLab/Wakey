@@ -1,256 +1,472 @@
 {
-  "sourceLanguage" : "en",
-  "strings" : {
-    "Device Info..." : {
-      "comment" : "Menu item to open the device info window",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Device Info..."
+  "sourceLanguage": "en",
+  "strings": {
+    "Device Info...": {
+      "comment": "Menu item to open the device info window",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Device Info..."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "设备信息…"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "设备信息…"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "裝置資訊…"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "裝置資訊…"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "デバイス情報…"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "デバイス情報…"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "기기 정보…"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "기기 정보…"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Información del dispositivo…"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Información del dispositivo…"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Informations sur l’appareil…"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informations sur l’appareil…"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Geräteinfo…"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geräteinfo…"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "設備資訊..."
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設備資訊..."
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "設備資訊..."
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設備資訊..."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Informazioni sul dispositivo..."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informazioni sul dispositivo..."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Informações do dispositivo..."
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informações do dispositivo..."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Информация об устройстве..."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Информация об устройстве..."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "معلومات الجهاز..."
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "معلومات الجهاز..."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cihaz Bilgisi..."
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cihaz Bilgisi..."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Apparaatinfo..."
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apparaatinfo..."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Informacje o urządzeniu..."
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informacje o urządzeniu..."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Thông tin thiết bị..."
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thông tin thiết bị..."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ข้อมูลอุปกรณ์..."
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ข้อมูลอุปกรณ์..."
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Info Perangkat..."
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Info Perangkat..."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Información del dispositivo…"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informacje o urządzeniu..."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Device Info..."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Device Info..."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Información del dispositivo…"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Device Info..."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informations sur l’appareil…"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Device Info..."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Device Info..."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Device Info..."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Device Info..."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Info Perangkat..."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Device Info..."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informações do dispositivo..."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informazioni sul dispositivo..."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informacje o urządzeniu..."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Device Info..."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Информация об устройстве..."
           }
         }
       }
     },
-    "No content" : {
-      "comment" : "Fallback shown when the main content provider is unavailable",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No content"
+    "No content": {
+      "comment": "Fallback shown when the main content provider is unavailable",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No content"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "暂无内容"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暂无内容"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "暫無內容"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暫無內容"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "コンテンツがありません"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "コンテンツがありません"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "콘텐츠 없음"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "콘텐츠 없음"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sin contenido"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin contenido"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aucun contenu"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun contenu"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kein Inhalt"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kein Inhalt"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "沒有內容"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "沒有內容"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "沒有內容"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "沒有內容"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nessun contenuto"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessun contenuto"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sem conteúdo"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sem conteúdo"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Нет контента"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нет контента"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "لا يوجد محتوى"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يوجد محتوى"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "İçerik yok"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "İçerik yok"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Geen inhoud"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geen inhoud"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Brak treści"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brak treści"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Không có nội dung"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không có nội dung"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ไม่มีเนื้อหา"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ไม่มีเนื้อหา"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tidak ada konten"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak ada konten"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin contenido"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brak treści"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No content"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No content"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin contenido"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No content"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun contenu"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No content"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No content"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No content"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No content"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak ada konten"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No content"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sem conteúdo"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessun contenuto"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brak treści"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No content"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нет контента"
           }
         }
       }
     }
   },
-  "version" : "1.1"
+  "version": "1.1"
 }
