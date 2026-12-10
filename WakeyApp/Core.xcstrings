@@ -43,7 +43,7 @@
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Informations sur l’appareil…"
+            "value": "Infos sur l'appareil…"
           }
         },
         "de": {
@@ -55,97 +55,97 @@
         "zh-HK": {
           "stringUnit": {
             "state": "translated",
-            "value": "設備資訊..."
+            "value": "裝置資訊…"
           }
         },
         "zh-TW": {
           "stringUnit": {
             "state": "translated",
-            "value": "設備資訊..."
+            "value": "裝置資訊…"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Informazioni sul dispositivo..."
+            "value": "Info dispositivo…"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Informações do dispositivo..."
+            "value": "Informações do dispositivo…"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Информация об устройстве..."
+            "value": "Информация об устройстве…"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "معلومات الجهاز..."
+            "value": "معلومات الجهاز…"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cihaz Bilgisi..."
+            "value": "Cihaz Bilgisi…"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apparaatinfo..."
+            "value": "Apparaatinfo…"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Informacje o urządzeniu..."
+            "value": "Informacje o urządzeniu…"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Thông tin thiết bị..."
+            "value": "Thông tin thiết bị…"
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "ข้อมูลอุปกรณ์..."
+            "value": "ข้อมูลอุปกรณ์…"
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Info Perangkat..."
+            "value": "Info Perangkat…"
           }
         },
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Información del dispositivo…"
+            "value": "Informació del dispositiu…"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Informacje o urządzeniu..."
+            "value": "Informace o zařízení…"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Device Info..."
+            "value": "Enhedsinfo…"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Device Info..."
+            "value": "Πληροφορίες συσκευής…"
           }
         },
         "es-419": {
@@ -157,79 +157,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Device Info..."
+            "value": "Laitteen tiedot…"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Informations sur l’appareil…"
+            "value": "Info sur l'appareil…"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Device Info..."
+            "value": "מידע על המכשיר…"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Device Info..."
+            "value": "डिवाइस जानकारी…"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Device Info..."
+            "value": "Informacije o uređaju…"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Device Info..."
+            "value": "Eszközinformációk…"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Info Perangkat..."
+            "value": "Maklumat Peranti…"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Device Info..."
+            "value": "Enhetsinfo…"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Informações do dispositivo..."
+            "value": "Informações do dispositivo…"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Informazioni sul dispositivo..."
+            "value": "Informații despre dispozitiv…"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Informacje o urządzeniu..."
+            "value": "Informácie o zariadení…"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Device Info..."
+            "value": "Enhetsinformation…"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Информация об устройстве..."
+            "value": "Інформація про пристрій…"
           }
         }
       }
@@ -246,19 +246,19 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "暂无内容"
+            "value": "无内容"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "暫無內容"
+            "value": "無內容"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "コンテンツがありません"
+            "value": "コンテンツなし"
           }
         },
         "ko": {
@@ -288,13 +288,13 @@
         "zh-HK": {
           "stringUnit": {
             "state": "translated",
-            "value": "沒有內容"
+            "value": "無內容"
           }
         },
         "zh-TW": {
           "stringUnit": {
             "state": "translated",
-            "value": "沒有內容"
+            "value": "無內容"
           }
         },
         "it": {
@@ -312,7 +312,7 @@
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нет контента"
+            "value": "Нет содержимого"
           }
         },
         "ar": {
@@ -336,7 +336,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak treści"
+            "value": "Brak zawartości"
           }
         },
         "vi": {
@@ -360,25 +360,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sin contenido"
+            "value": "Sense contingut"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak treści"
+            "value": "Žádný obsah"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No content"
+            "value": "Intet indhold"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No content"
+            "value": "Χωρίς περιεχόμενο"
           }
         },
         "es-419": {
@@ -390,7 +390,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No content"
+            "value": "Ei sisältöä"
           }
         },
         "fr-CA": {
@@ -402,37 +402,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No content"
+            "value": "אין תוכן"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No content"
+            "value": "कोई सामग्री नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No content"
+            "value": "Nema sadržaja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No content"
+            "value": "Nincs tartalom"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak ada konten"
+            "value": "Tiada kandungan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No content"
+            "value": "Ingen innhold"
           }
         },
         "pt-PT": {
@@ -444,25 +444,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessun contenuto"
+            "value": "Fără conținut"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak treści"
+            "value": "Žiadny obsah"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No content"
+            "value": "Inget innehåll"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нет контента"
+            "value": "Немає вмісту"
           }
         }
       }

@@ -26,25 +26,25 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "アイケア"
+            "value": "目のケア"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "눈 관리"
+            "value": "눈 건강"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cuidado ocular"
+            "value": "Cuidado de los ojos"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Soins oculaires"
+            "value": "Soin des yeux"
           }
         },
         "de": {
@@ -56,13 +56,13 @@
         "zh-HK": {
           "stringUnit": {
             "state": "translated",
-            "value": "眼部護理"
+            "value": "護眼"
           }
         },
         "zh-TW": {
           "stringUnit": {
             "state": "translated",
-            "value": "眼部護理"
+            "value": "護眼"
           }
         },
         "it": {
@@ -74,19 +74,19 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cuidados com os olhos"
+            "value": "Cuidado com os olhos"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Уход за глазами"
+            "value": "Забота о глазах"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "العناية بالعيون"
+            "value": "العناية بالعين"
           }
         },
         "tr": {
@@ -98,13 +98,13 @@
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Oogzorg"
+            "value": "Oogverzorging"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pielęgnacja oczu"
+            "value": "Ochrona wzroku"
           }
         },
         "vi": {
@@ -116,7 +116,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "บำรุงสายตา"
+            "value": "ดูแลดวงตา"
           }
         },
         "id": {
@@ -128,109 +128,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cuidado ocular"
+            "value": "Cura ocular"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pielęgnacja oczu"
+            "value": "Péče o oči"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eye Care"
+            "value": "Øjenpleje"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eye Care"
+            "value": "Φροντίδα ματιών"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cuidado ocular"
+            "value": "Cuidado de los ojos"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eye Care"
+            "value": "Silmien hoito"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Soins oculaires"
+            "value": "Soin des yeux"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eye Care"
+            "value": "טיפול בעיניים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eye Care"
+            "value": "आँखों की देखभाल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eye Care"
+            "value": "Njega očiju"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eye Care"
+            "value": "Szemápolás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Perawatan Mata"
+            "value": "Penjagaan Mata"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eye Care"
+            "value": "Øyepleie"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cuidados com os olhos"
+            "value": "Cuidado ocular"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cura degli occhi"
+            "value": "Îngrijirea ochilor"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pielęgnacja oczu"
+            "value": "Starostlivosť o oči"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eye Care"
+            "value": "Ögonvård"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Уход за глазами"
+            "value": "Турбота про очі"
           }
         }
       }
@@ -248,13 +248,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "启动失败"
+            "value": "无法启动"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "啟動失敗"
+            "value": "無法啟動"
           }
         },
         "ja": {
@@ -272,7 +272,7 @@
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al iniciar"
+            "value": "No se pudo iniciar"
           }
         },
         "fr": {
@@ -290,19 +290,19 @@
         "zh-HK": {
           "stringUnit": {
             "state": "translated",
-            "value": "啟動失敗"
+            "value": "無法啟動"
           }
         },
         "zh-TW": {
           "stringUnit": {
             "state": "translated",
-            "value": "啟動失敗"
+            "value": "無法啟動"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impossibile avviare"
+            "value": "Avvio non riuscito"
           }
         },
         "pt-BR": {
@@ -320,7 +320,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "فشل في البدء"
+            "value": "فشل البدء"
           }
         },
         "tr": {
@@ -344,55 +344,55 @@
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Không thể bắt đầu"
+            "value": "Không thể khởi động"
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "ไม่สามารถเริ่มต้นได้"
+            "value": "เริ่มต้นไม่สำเร็จ"
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gagal Memulai"
+            "value": "Gagal Dimulai"
           }
         },
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al iniciar"
+            "value": "No s'ha pogut iniciar"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie udało się uruchomić"
+            "value": "Spuštění se nezdařilo"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to Start"
+            "value": "Kunne ikke starte"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to Start"
+            "value": "Αποτυχία εκκίνησης"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al iniciar"
+            "value": "No se pudo iniciar"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to Start"
+            "value": "Käynnistys epäonnistui"
           }
         },
         "fr-CA": {
@@ -404,37 +404,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to Start"
+            "value": "ההפעלה נכשלה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to Start"
+            "value": "शुरू करने में विफल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to Start"
+            "value": "Pokretanje nije uspjelo"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to Start"
+            "value": "Indítás sikertelen"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gagal Memulai"
+            "value": "Gagal Dimulakan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to Start"
+            "value": "Kunne ikke starte"
           }
         },
         "pt-PT": {
@@ -446,25 +446,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impossibile avviare"
+            "value": "Pornirea a eșuat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie udało się uruchomić"
+            "value": "Spustenie zlyhalo"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to Start"
+            "value": "Det gick inte att starta"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не удалось запустить"
+            "value": "Не вдалося запустити"
           }
         }
       }
@@ -482,13 +482,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "补水"
+            "value": "补水提醒"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "補水"
+            "value": "補水提醒"
           }
         },
         "ja": {
@@ -500,7 +500,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "수분 보충"
+            "value": "수분 섭취"
           }
         },
         "es": {
@@ -518,19 +518,19 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trinken"
+            "value": "Flüssigkeitszufuhr"
           }
         },
         "zh-HK": {
           "stringUnit": {
             "state": "translated",
-            "value": "保濕"
+            "value": "補水提醒"
           }
         },
         "zh-TW": {
           "stringUnit": {
             "state": "translated",
-            "value": "保濕"
+            "value": "補水提醒"
           }
         },
         "it": {
@@ -548,7 +548,7 @@
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Увлажнение"
+            "value": "Гидратация"
           }
         },
         "ar": {
@@ -560,7 +560,7 @@
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hidrasyon"
+            "value": "Su Tüketimi"
           }
         },
         "nl": {
@@ -572,19 +572,19 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nawilżenie"
+            "value": "Nawodnienie"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hydrat hóa"
+            "value": "Bổ sung nước"
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "การให้ความชุ่มชื้น"
+            "value": "การดื่มน้ำ"
           }
         },
         "id": {
@@ -596,25 +596,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hidratación"
+            "value": "Hidratació"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nawilżenie"
+            "value": "Hydratace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hydration"
+            "value": "Væskeindtag"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hydration"
+            "value": "Ενυδάτωση"
           }
         },
         "es-419": {
@@ -626,7 +626,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hydration"
+            "value": "Nesteytys"
           }
         },
         "fr-CA": {
@@ -638,25 +638,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hydration"
+            "value": "שתייה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hydration"
+            "value": "जलयोजन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hydration"
+            "value": "Hidratacija"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hydration"
+            "value": "Hidratáció"
           }
         },
         "ms": {
@@ -668,7 +668,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hydration"
+            "value": "Væskeinntak"
           }
         },
         "pt-PT": {
@@ -680,25 +680,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Idratazione"
+            "value": "Hidratare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nawilżenie"
+            "value": "Hydratácia"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hydration"
+            "value": "Vätskeintag"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Увлажнение"
+            "value": "Гідратація"
           }
         }
       }
@@ -716,25 +716,25 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "通知权限已关闭"
+            "value": "通知已关闭"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "通知權限已關閉"
+            "value": "通知已關閉"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "通知がオフになっています"
+            "value": "通知がオフです"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "알림이 꺼져 있습니다"
+            "value": "알림이 꺼져 있음"
           }
         },
         "es": {
@@ -752,7 +752,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mitteilungen sind deaktiviert"
+            "value": "Mitteilungen sind aus"
           }
         },
         "zh-HK": {
@@ -788,7 +788,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "الإخطارات معطلة"
+            "value": "الإشعارات متوقفة"
           }
         },
         "tr": {
@@ -812,7 +812,7 @@
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Thông báo đã tắt"
+            "value": "Thông báo đang tắt"
           }
         },
         "th": {
@@ -824,31 +824,31 @@
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notifikasi tidak aktif"
+            "value": "Notifikasi mati"
           }
         },
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Las notificaciones están desactivadas"
+            "value": "Les notificacions estan desactivades"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Powiadomienia są wyłączone"
+            "value": "Oznámení jsou vypnutá"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notifications are off"
+            "value": "Notifikationer er slået fra"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notifications are off"
+            "value": "Οι ειδοποιήσεις είναι απενεργοποιημένες"
           }
         },
         "es-419": {
@@ -860,7 +860,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notifications are off"
+            "value": "Ilmoitukset ovat pois päältä"
           }
         },
         "fr-CA": {
@@ -872,37 +872,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notifications are off"
+            "value": "ההתראות כבויות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notifications are off"
+            "value": "सूचनाएँ बंद हैं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notifications are off"
+            "value": "Obavijesti su isključene"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notifications are off"
+            "value": "Az értesítések ki vannak kapcsolva"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notifikasi tidak aktif"
+            "value": "Pemberitahuan dimatikan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notifications are off"
+            "value": "Varsler er av"
           }
         },
         "pt-PT": {
@@ -914,25 +914,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le notifiche sono disattivate"
+            "value": "Notificările sunt dezactivate"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Powiadomienia są wyłączone"
+            "value": "Upozornenia sú vypnuté"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notifications are off"
+            "value": "Aviseringar är av"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Уведомления отключены"
+            "value": "Сповіщення вимкнено"
           }
         }
       }
@@ -950,13 +950,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "前往设置"
+            "value": "打开设置"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "前往設定"
+            "value": "打開設定"
           }
         },
         "ja": {
@@ -974,7 +974,7 @@
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abrir ajustes"
+            "value": "Abrir Ajustes"
           }
         },
         "fr": {
@@ -992,13 +992,13 @@
         "zh-HK": {
           "stringUnit": {
             "state": "translated",
-            "value": "開啟設定"
+            "value": "打開設定"
           }
         },
         "zh-TW": {
           "stringUnit": {
             "state": "translated",
-            "value": "開啟設定"
+            "value": "打開設定"
           }
         },
         "it": {
@@ -1010,7 +1010,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abra Configurações"
+            "value": "Abrir Ajustes"
           }
         },
         "ru": {
@@ -1022,7 +1022,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "افتح الإعدادات"
+            "value": "فتح الإعدادات"
           }
         },
         "tr": {
@@ -1040,13 +1040,13 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz Ustawienia"
+            "value": "Otwórz ustawienia"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mở cài đặt"
+            "value": "Mở Cài đặt"
           }
         },
         "th": {
@@ -1064,37 +1064,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abrir ajustes"
+            "value": "Obre la configuració"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz Ustawienia"
+            "value": "Otevřít nastavení"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Settings"
+            "value": "Åbn Indstillinger"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Settings"
+            "value": "Άνοιγμα Ρυθμίσεων"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abrir ajustes"
+            "value": "Abrir configuración"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Settings"
+            "value": "Avaa asetukset"
           }
         },
         "fr-CA": {
@@ -1106,67 +1106,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Settings"
+            "value": "פתח הגדרות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Settings"
+            "value": "सेटिंग्स खोलें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Settings"
+            "value": "Otvori postavke"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Settings"
+            "value": "Beállítások megnyitása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buka Pengaturan"
+            "value": "Buka Tetapan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Settings"
+            "value": "Åpne Innstillinger"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abra Configurações"
+            "value": "Abrir Definições"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apri Impostazioni"
+            "value": "Deschide setările"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz Ustawienia"
+            "value": "Otvoriť nastavenia"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Settings"
+            "value": "Öppna Inställningar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Открыть настройки"
+            "value": "Відкрити налаштування"
           }
         }
       }
@@ -1244,7 +1244,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configurações"
+            "value": "Ajustes"
           }
         },
         "ru": {
@@ -1298,37 +1298,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ajustes"
+            "value": "Configuració"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ustawienia"
+            "value": "Nastavení"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings"
+            "value": "Indstillinger"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings"
+            "value": "Ρυθμίσεις"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ajustes"
+            "value": "Configuración"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings"
+            "value": "Asetukset"
           }
         },
         "fr-CA": {
@@ -1340,67 +1340,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings"
+            "value": "הגדרות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings"
+            "value": "सेटिंग्स"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings"
+            "value": "Postavke"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings"
+            "value": "Beállítások"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pengaturan"
+            "value": "Tetapan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings"
+            "value": "Innstillinger"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configurações"
+            "value": "Definições"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impostazioni"
+            "value": "Setări"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ustawienia"
+            "value": "Nastavenia"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings"
+            "value": "Inställningar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Настройки"
+            "value": "Налаштування"
           }
         }
       }
@@ -1460,109 +1460,109 @@
         "zh-HK": {
           "stringUnit": {
             "state": "translated",
-            "value": "設定..."
+            "value": "設定…"
           }
         },
         "zh-TW": {
           "stringUnit": {
             "state": "translated",
-            "value": "設定..."
+            "value": "設定…"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impostazioni..."
+            "value": "Impostazioni…"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configurações..."
+            "value": "Ajustes…"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Настройки..."
+            "value": "Настройки…"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "الإعدادات..."
+            "value": "الإعدادات…"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ayarlar..."
+            "value": "Ayarlar…"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instellingen..."
+            "value": "Instellingen…"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ustawienia..."
+            "value": "Ustawienia…"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cài đặt..."
+            "value": "Cài đặt…"
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "การตั้งค่า..."
+            "value": "การตั้งค่า…"
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pengaturan..."
+            "value": "Pengaturan…"
           }
         },
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ajustes…"
+            "value": "Configuració…"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ustawienia..."
+            "value": "Nastavení…"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings..."
+            "value": "Indstillinger…"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings..."
+            "value": "Ρυθμίσεις…"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ajustes…"
+            "value": "Configuración…"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings..."
+            "value": "Asetukset…"
           }
         },
         "fr-CA": {
@@ -1574,67 +1574,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings..."
+            "value": "הגדרות…"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings..."
+            "value": "सेटिंग्स…"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings..."
+            "value": "Postavke…"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings..."
+            "value": "Beállítások…"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pengaturan..."
+            "value": "Tetapan…"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings..."
+            "value": "Innstillinger…"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configurações..."
+            "value": "Definições…"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impostazioni..."
+            "value": "Setări…"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ustawienia..."
+            "value": "Nastavenia…"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings..."
+            "value": "Inställningar…"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Настройки..."
+            "value": "Налаштування…"
           }
         }
       }
@@ -1652,13 +1652,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "活动"
+            "value": "伸展"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "活動"
+            "value": "伸展"
           }
         },
         "ja": {
@@ -1676,13 +1676,13 @@
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estiramientos"
+            "value": "Estiramiento"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Étirements"
+            "value": "Étirement"
           }
         },
         "de": {
@@ -1706,55 +1706,55 @@
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Allungare"
+            "value": "Allungamento"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esticar"
+            "value": "Alongamento"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Растянуть"
+            "value": "Разминка"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "تمتد"
+            "value": "التمدد"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Streç"
+            "value": "Esneme"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Strek"
+            "value": "Strekken"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozciągnij"
+            "value": "Rozciąganie"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Căng ra"
+            "value": "Giãn cơ"
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "ยืดกล้ามเนื้อ"
+            "value": "การยืดกล้ามเนื้อ"
           }
         },
         "id": {
@@ -1766,109 +1766,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estiramientos"
+            "value": "Estiraments"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozciągnij"
+            "value": "Protahování"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stretch"
+            "value": "Udstrækning"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stretch"
+            "value": "Διάταση"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estiramientos"
+            "value": "Estiramiento"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stretch"
+            "value": "Venyttely"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Étirements"
+            "value": "Étirement"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stretch"
+            "value": "מתיחות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stretch"
+            "value": "स्ट्रेच"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stretch"
+            "value": "Istezanje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stretch"
+            "value": "Nyújtózkodás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Peregangan"
+            "value": "Regangan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stretch"
+            "value": "Tøyninger"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esticar"
+            "value": "Alongamento"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Allungare"
+            "value": "Întindere"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozciągnij"
+            "value": "Naťahovanie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stretch"
+            "value": "Stretching"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Растянуть"
+            "value": "Розтяжка"
           }
         }
       }
@@ -1988,7 +1988,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "ข้อผิดพลาดที่ไม่รู้จัก"
+            "value": "ข้อผิดพลาดที่ไม่ทราบสาเหตุ"
           }
         },
         "id": {
@@ -2000,25 +2000,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error desconocido"
+            "value": "Error desconegut"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nieznany błąd"
+            "value": "Neznámá chyba"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown error"
+            "value": "Ukendt fejl"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown error"
+            "value": "Άγνωστο σφάλμα"
           }
         },
         "es-419": {
@@ -2030,7 +2030,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown error"
+            "value": "Tuntematon virhe"
           }
         },
         "fr-CA": {
@@ -2042,37 +2042,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown error"
+            "value": "שגיאה לא ידועה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown error"
+            "value": "अज्ञात त्रुटि"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown error"
+            "value": "Nepoznata pogreška"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown error"
+            "value": "Ismeretlen hiba"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kesalahan tidak diketahui"
+            "value": "Ralat tidak diketahui"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown error"
+            "value": "Ukjent feil"
           }
         },
         "pt-PT": {
@@ -2084,25 +2084,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Errore sconosciuto"
+            "value": "Eroare necunoscută"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nieznany błąd"
+            "value": "Neznáma chyba"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown error"
+            "value": "Okänt fel"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Неизвестная ошибка"
+            "value": "Невідома помилка"
           }
         }
       }
@@ -2352,55 +2352,55 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wakey 只能在打开时提醒你。开启通知后，退到后台也能收到提醒。"
+            "value": "Wakey 仅在其打开时才能提醒你。请开启通知，以便在后台接收提醒。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wakey 只能在開啟時提醒你。開啟通知後，退到背景也能收到提醒。"
+            "value": "Wakey 僅在其開啟時才能提醒你。請開啟通知，以便在背景接收提醒。"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wakey は開いている間だけリマインダーをお知らせできます。バックグラウンドでもリマインダーを受け取るには、通知をオンにしてください。"
+            "value": "Wakey は開いている間しか通知できません。バックグラウンドでリマインダーを受け取るには通知をオンにしてください。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wakey는 열려 있는 동안에만 알림을 보낼 수 있습니다. 백그라운드에서도 알림을 받으려면 알림을 켜세요."
+            "value": "Wakey는 열려 있는 동안에만 알려줄 수 있습니다. 백그라운드에서 알림을 받으려면 알림을 켜세요."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wakey solo puede recordarte mientras está abierto. Activa las notificaciones para recibir recordatorios en segundo plano."
+            "value": "Wakey solo puede recordártelo mientras está abierto. Activa las notificaciones para recibir recordatorios en segundo plano."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wakey ne peut vous rappeler des choses que lorsqu’il est ouvert. Activez les notifications pour recevoir des rappels en arrière-plan."
+            "value": "Wakey ne peut vous rappeler que lorsqu'il est ouvert. Activez les notifications pour recevoir des rappels en arrière-plan."
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wakey kann dich nur erinnern, solange es geöffnet ist. Aktiviere Mitteilungen, um Erinnerungen im Hintergrund zu erhalten."
+            "value": "Wakey kann dich nur erinnern, während es geöffnet ist. Aktiviere Mitteilungen, um Erinnerungen im Hintergrund zu erhalten."
           }
         },
         "zh-HK": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wakey 只能在開啟時提醒您。開啟通知以在背景取得提醒。"
+            "value": "Wakey 僅在其開啟時才能提醒你。請開啟通知，以便在背景接收提醒。"
           }
         },
         "zh-TW": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wakey 只能在開啟時提醒您。開啟通知以在背景取得提醒。"
+            "value": "Wakey 僅在其開啟時才能提醒你。請開啟通知，以便在背景接收提醒。"
           }
         },
         "it": {
@@ -2412,163 +2412,163 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wakey só pode lembrá-lo enquanto estiver aberto. Ative as notificações para receber lembretes em segundo plano."
+            "value": "O Wakey só pode lembrá-lo enquanto está aberto. Ative as notificações para receber lembretes em segundo plano."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wakey может напоминать вам только тогда, когда он открыт. Включите уведомления, чтобы получать напоминания в фоновом режиме."
+            "value": "Wakey может напоминать только пока открыт. Включите уведомления, чтобы получать напоминания в фоновом режиме."
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "يمكن لـ Wakey تذكيرك فقط عندما يكون مفتوحًا. قم بتشغيل الإشعارات للحصول على تذكيرات في الخلفية."
+            "value": "‏يمكن لـ Wakey تذكيرك فقط أثناء فتحه. فعّل الإشعارات لتلقي التذكيرات في الخلفية."
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wakey size yalnızca açıkken hatırlatma yapabilir. Arka planda hatırlatıcılar almak için bildirimleri açın."
+            "value": "Wakey yalnızca açıkken hatırlatabilir. Arka planda hatırlatıcı almak için bildirimleri açın."
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wakey kan u er alleen aan herinneren als deze open is. Schakel meldingen in om herinneringen op de achtergrond te ontvangen."
+            "value": "Wakey kan je alleen herinneren terwijl het open is. Zet meldingen aan om herinneringen op de achtergrond te ontvangen."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wakey może Ci przypominać tylko wtedy, gdy jest otwarty. Włącz powiadomienia, aby otrzymywać przypomnienia w tle."
+            "value": "Wakey może przypominać tylko gdy jest otwarty. Włącz powiadomienia, aby otrzymywać przypomnienia w tle."
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wakey chỉ có thể nhắc nhở bạn khi nó mở. Bật thông báo để nhận lời nhắc ở chế độ nền."
+            "value": "Wakey chỉ có thể nhắc bạn khi đang mở. Bật thông báo để nhận lời nhắc trong nền."
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wakey สามารถเตือนคุณได้เฉพาะในขณะที่เปิดอยู่เท่านั้น เปิดการแจ้งเตือนเพื่อรับการแจ้งเตือนในเบื้องหลัง"
+            "value": "Wakey จะเตือนคุณได้เฉพาะเมื่อเปิดอยู่เท่านั้น เปิดการแจ้งเตือนเพื่อรับการเตือนเบื้องหลัง"
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wakey hanya dapat mengingatkan Anda saat terbuka. Aktifkan notifikasi untuk mendapatkan pengingat di latar belakang."
+            "value": "Wakey hanya dapat mengingatkan Anda saat terbuka. Aktifkan notifikasi untuk menerima pengingat di latar belakang."
           }
         },
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wakey solo puede recordarte mientras está abierto. Activa las notificaciones para recibir recordatorios en segundo plano."
+            "value": "Wakey només et pot recordar mentre està obert. Activa les notificacions per rebre recordatoris en segon pla."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wakey może Ci przypominać tylko wtedy, gdy jest otwarty. Włącz powiadomienia, aby otrzymywać przypomnienia w tle."
+            "value": "Wakey vám může připomínat pouze tehdy, když je otevřený. Zapněte oznámení, abyste dostávali připomínky na pozadí."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wakey can only remind you while it is open. Turn on notifications to get reminders in the background."
+            "value": "Wakey kan kun minde dig om det, mens det er åbent. Slå notifikationer til for at få påmindelser i baggrunden."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wakey can only remind you while it is open. Turn on notifications to get reminders in the background."
+            "value": "Το Wakey μπορεί να σας υπενθυμίζει μόνο όσο είναι ανοιχτό. Ενεργοποιήστε τις ειδοποιήσεις για υπενθυμίσεις στο παρασκήνιο."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wakey solo puede recordarte mientras está abierto. Activa las notificaciones para recibir recordatorios en segundo plano."
+            "value": "Wakey solo puede recordártelo mientras está abierto. Activa las notificaciones para recibir recordatorios en segundo plano."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wakey can only remind you while it is open. Turn on notifications to get reminders in the background."
+            "value": "Wakey voi muistuttaa sinua vain sen ollessa auki. Ota ilmoitukset käyttöön saadaksesi muistutuksia taustalla."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wakey ne peut vous rappeler des choses que lorsqu’il est ouvert. Activez les notifications pour recevoir des rappels en arrière-plan."
+            "value": "Wakey ne peut vous rappeler que lorsqu'il est ouvert. Activez les notifications pour recevoir des rappels en arrière-plan."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wakey can only remind you while it is open. Turn on notifications to get reminders in the background."
+            "value": "‏Wakey יכול להזכיר לך רק כשהאפליקציה פתוחה. הפעל התראות כדי לקבל תזכורות ברקע."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wakey can only remind you while it is open. Turn on notifications to get reminders in the background."
+            "value": "Wakey केवल तभी याद दिला सकता है जब वह खुला हो। पृष्ठभूमि में अनुस्मारक पाने के लिए सूचनाएँ चालू करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wakey can only remind you while it is open. Turn on notifications to get reminders in the background."
+            "value": "Wakey vas može podsjećati samo dok je otvoren. Uključite obavijesti za podsjetnike u pozadini."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wakey can only remind you while it is open. Turn on notifications to get reminders in the background."
+            "value": "A Wakey csak akkor tud emlékeztetni, ha nyitva van. Kapcsold be az értesítéseket, hogy a háttérben is kaphass emlékeztetőket."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wakey hanya dapat mengingatkan Anda saat terbuka. Aktifkan notifikasi untuk mendapatkan pengingat di latar belakang."
+            "value": "Wakey hanya boleh mengingatkan anda semasa ia dibuka. Hidupkan pemberitahuan untuk menerima peringatan di latar belakang."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wakey can only remind you while it is open. Turn on notifications to get reminders in the background."
+            "value": "Wakey kan bare minne deg på det mens det er åpent. Slå på varsler for å få påminnelser i bakgrunnen."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wakey só pode lembrá-lo enquanto estiver aberto. Ative as notificações para receber lembretes em segundo plano."
+            "value": "O Wakey só pode lembrá-lo enquanto está aberto. Ative as notificações para receber lembretes em segundo plano."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wakey può ricordartelo solo mentre è aperto. Attiva le notifiche per ricevere promemoria in background."
+            "value": "Wakey îți poate reaminti doar cât timp este deschis. Activează notificările pentru a primi memento-uri în fundal."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wakey może Ci przypominać tylko wtedy, gdy jest otwarty. Włącz powiadomienia, aby otrzymywać przypomnienia w tle."
+            "value": "Wakey vám môže pripomínať iba vtedy, keď je otvorený. Zapnite upozornenia, aby ste dostávali pripomienky na pozadí."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wakey can only remind you while it is open. Turn on notifications to get reminders in the background."
+            "value": "Wakey kan bara påminna dig medan det är öppet. Slå på aviseringar för att få påminnelser i bakgrunden."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wakey может напоминать вам только тогда, когда он открыт. Включите уведомления, чтобы получать напоминания в фоновом режиме."
+            "value": "Wakey може нагадувати лише коли відкритий. Увімкніть сповіщення, щоб отримувати нагадування у фоновому режимі."
           }
         }
       }
